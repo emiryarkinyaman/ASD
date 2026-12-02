@@ -77,7 +77,7 @@ Special thanks to the authors for their contributions to the field.
 
 ## 🔒 License & Copyright
 
-© 2022 Emir Yarkın Yaman.
+© 2026 Emir Yarkın Yaman.
 
 **Strictly Prohibited:** Commercial use, redistribution, or modification of this code for production systems without prior written consent.
 
