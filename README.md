@@ -77,10 +77,11 @@ Special thanks to the authors for their contributions to the field.
 
 ## 🔒 License & Copyright
 
-© 2026 Emir Yarkın Yaman.
+**Copyright (c) 2026 Emir Yarkın Yaman.**
 
-**Strictly Prohibited:** Commercial use, redistribution, or modification of this code for production systems without prior written consent.
+This project is licensed under the **[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)** *(Source-Available)*.
 
-**Allowed:** You may view and fork this repository to review the code structure and methodology.
+- **Permitted:** Viewing, running, modifying, and sharing the code for **personal, educational, research, and other noncommercial purposes** (provided copyright notices and license terms remain intact).
+- **Prohibited:** Any commercial use, commercial distribution, resale, or integration into commercial products/services without prior written permission from the author.
 
-This project is published for portfolio and academic review purposes only. For inquiries regarding the methodology or collaboration, please contact.
+For commercial licensing inquiries, contact [emiryaman@hacettepe.edu.tr](mailto:emiryaman@hacettepe.edu.tr). See the [`LICENSE`](LICENSE) file for the complete legal terms.
